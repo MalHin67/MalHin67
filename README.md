@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**MalHin67/MalHin67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich bin [Malte](#), Mediengestalter aus Deutschland mit Fokus auf Webdesign.
 
-Here are some ideas to get you started:
+Ich gestalte und baue, was ich mir vorstellen kann.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mein Haupt-Tech-Stack ist WordPress. Meine liebsten Tools sind Figma und Illustrator.
+
+**Fun Facts:**
+
+**📜 Geschichte**
+- Kann stundenlang über historische Ereignisse reden
+- Alte Karten und Zeitleisten faszinieren mich fast wie gutes Design
+- Geschichte inspiriert oft meine Farbpaletten und Konzepte
+
+**🎮 Gaming**
+- Gaming ist mein Ausgleich und Inspirationsquelle zugleich
+- Achte beim Zocken mehr auf UI/UX und Artstyle als auf den Highscore
+- Manche Ideen entstehen zwischen zwei Runden
+
+**Hobbies:** Geschichte, Gaming, Illustration
